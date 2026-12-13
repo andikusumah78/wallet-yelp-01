@@ -12,6 +12,7 @@ assert 1 <= len(LINE) <= 199, len(LINE)
 assert "\n" not in LINE
 assert "banana case" in LINE and "subscription" in LINE
 assert LINE.startswith("\u2605\u2606\u2606\u2606\u2606")
+assert LINE.isprintable() and LINE == LINE.strip()
 
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
